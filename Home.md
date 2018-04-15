@@ -1,1 +1,1 @@
-Welcome to the PHP_MYSQL wiki!
+This wiki will provide information related to php,mysql
